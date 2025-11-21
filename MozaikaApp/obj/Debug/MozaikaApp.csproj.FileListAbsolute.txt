@@ -1,0 +1,15 @@
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\bin\Debug\MozaikaApp.exe.config
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\bin\Debug\MozaikaApp.exe
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\bin\Debug\MozaikaApp.pdb
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.csproj.AssemblyReference.cache
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.Form1.resources
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.Form2.resources
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.Properties.Resources.resources
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.csproj.GenerateResource.cache
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.csproj.CoreCompileInputs.cache
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.exe
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.pdb
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.exe.config
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.Form3.resources
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.Form4.resources
+D:\коляга\4 КУРС\УП 02.01\ЛР\MozaikaApp\obj\Debug\MozaikaApp.Form5.resources
